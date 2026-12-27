@@ -1,9 +1,9 @@
 <!-- HERO -->
 <div align="center">
 
-<img width="100%" alt="Sarvesh Kasrung — Java Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,50:164E63,100:0891B2&text=Sarvesh%20Kasrung&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Java%20%7C%20Spring%20Boot%20%7C%20React&descAlignY=60&descSize=20&animation=fadeIn"/>
+<img width="100%" alt="Sarvesh Kasrung — Java Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:0D1117,45:164E63,100:0891B2&text=Sarvesh%20Kasrung&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Java%20%7C%20Spring%20Boot%20%7C%20React&descAlignY=60&descSize=20&animation=twinkling"/>
 
-<img alt="Animated developer introduction" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+%26+REST+API+Development;React+%26+React+Native+Applications;Designing+Multi-Tenant+Systems;Building+Lensify+%E2%80%94+One+Feature+at+a+Time"/>
+<img alt="Animated developer introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+%26+REST+API+Development;React+%26+React+Native+Applications;Designing+Multi-Tenant+Systems;Building+Lensify+%E2%80%94+One+Feature+at+a+Time"/>
 
 <br/>
 
@@ -15,11 +15,11 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👋 Developer Profile
 
 <img align="right" width="260" alt="Animated coding illustration" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-I'm a B.Sc. Information Technology graduate based in Mumbai, India, with experience in application support and a passion for building full-stack applications.
+I'm a B.Sc. Information Technology graduate from Mumbai, India, with experience in application support and a passion for building secure, maintainable full-stack applications. I enjoy turning real business requirements into working software.
 
 - 🎓 Pursuing Java Full Stack Development training at IT Vedant.
 - 🛠️ Building **Lensify**, a multi-tenant optical shop management system.
@@ -67,7 +67,13 @@ I'm a B.Sc. Information Technology graduate based in Mumbai, India, with experie
 
 ## 🚀 Featured Project — Lensify
 
-### Optical Shop Management System
+<div align="center">
+
+<img width="100%" alt="Lensify — A full-stack optical shop management platform" src="https://capsule-render.vercel.app/api?type=rounded&height=120&color=0:0D1117,100:164E63&text=LENSIFY&fontSize=46&fontColor=FFFFFF&desc=Optical%20Shop%20Management%20System&descSize=15&descAlignY=80&animation=fadeIn"/>
+
+<img alt="Lensify features cycling" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2400&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Multi-Tenant+Architecture;Secure+JWT+Authentication;Customer+%26+Prescription+Management;Inventory%2C+Orders+%26+Billing"/>
+
+</div>
 
 A full-stack application designed to streamline optical shop operations using a multi-tenant architecture.
 
@@ -109,6 +115,15 @@ flowchart TD
 
 </div>
 
+### Repositories at a Glance
+
+<div align="center">
+
+<a href="https://github.com/kasrungsarvesh/Lensify"><img width="48%" alt="Lensify frontend repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=kasrungsarvesh&repo=Lensify&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE"/></a>
+<a href="https://github.com/kasrungsarvesh/lensify-backend"><img width="48%" alt="Lensify backend repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=kasrungsarvesh&repo=lensify-backend&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE"/></a>
+
+</div>
+
 ## 📂 More Projects
 
 | Project | Technologies | Description |
@@ -124,6 +139,8 @@ flowchart TD
 
 <div align="center">
 
+<img alt="GitHub activity animated heading" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Every+commit+is+a+step+forward;Learning+through+real+projects"/>
+
 <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=kasrungsarvesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE"/>
 <img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=kasrungsarvesh&theme=tokyonight&hide_border=true&background=0D1117"/>
 
@@ -133,18 +150,6 @@ flowchart TD
 <img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kasrungsarvesh&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true"/>
 
 </div>
-
-<!-- Enable the snake section after .github/workflows/snake.yml runs successfully by removing the next opening comment marker and its closing marker. -->
-<!--
-## 🐍 Animated Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kasrungsarvesh/kasrungsarvesh/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kasrungsarvesh/kasrungsarvesh/output/snake.svg"/>
-  <img width="100%" alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/kasrungsarvesh/kasrungsarvesh/output/snake.svg"/>
-</picture>
--->
-<!-- Until the workflow runs, the activity graph above remains available. -->
 
 ## 🏆 GitHub Trophies
 
@@ -157,6 +162,16 @@ flowchart TD
 ---
 
 ## 🎯 Current Learning Roadmap
+
+| Focus area | Topics |
+| :--- | :--- |
+| Backend engineering | Spring Security, JPA, transaction management |
+| Architecture | Multi-tenancy, database design, scalability |
+| Frontend & mobile | React, React Native, responsive interfaces |
+| Developer workflow | Testing, debugging, Git and deployment |
+| Computer science fundamentals | Data structures, algorithms and system design |
+
+### My Developer Mindset
 
 ```java
 public class DeveloperJourney {
@@ -177,7 +192,7 @@ public class DeveloperJourney {
 
 **Open to Java Full Stack & Junior Software Developer opportunities.**
 
-*Code. Learn. Build. Improve.*
+<img alt="Closing animated message" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2300&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Code.;Learn.;Build.;Improve.;Let%27s+build+something+meaningful."/>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:164E63,100:0891B2"/>
 
