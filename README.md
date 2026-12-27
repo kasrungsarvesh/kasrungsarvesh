@@ -1,172 +1,184 @@
-
+<!-- HERO -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&text=Sarvesh%20Kasrung&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20React%20Developer%20%7C%20Spring%20Boot&descAlignY=58&descSize=20"/>
+<img width="100%" alt="Sarvesh Kasrung — Java Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,50:164E63,100:0891B2&text=Sarvesh%20Kasrung&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Java%20%7C%20Spring%20Boot%20%7C%20React&descAlignY=60&descSize=20&animation=fadeIn"/>
 
-# Hi 👋 I'm Sarvesh Kasrung
+<img alt="Animated developer introduction" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+%26+REST+API+Development;React+%26+React+Native+Applications;Designing+Multi-Tenant+Systems;Building+Lensify+%E2%80%94+One+Feature+at+a+Time"/>
 
-### Java Full Stack Developer • React Developer • Spring Boot Enthusiast
+<br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=800&color=00C9FF&center=true&vCenter=true&width=850&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;React+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies"/>
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=kasrungsarvesh&style=for-the-badge&color=0e75b6"/>
-<img src="https://img.shields.io/github/followers/kasrungsarvesh?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/github/stars/kasrungsarvesh?affiliations=OWNER&style=for-the-badge"/>
-</p>
+<a href="https://github.com/kasrungsarvesh?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/Explore_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/></a>
+<a href="mailto:kasrungsarvesh3@gmail.com"><img alt="Email Sarvesh" src="https://img.shields.io/badge/Let's_Connect-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=kasrungsarvesh&style=for-the-badge&color=0891b2"/>
 
 </div>
 
 ---
-
-<img align="right" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
 ## 👨‍💻 About Me
 
-🎓 B.Sc. Information Technology Graduate
+<img align="right" width="260" alt="Animated coding illustration" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-💼 Application Support Engineer
+I'm a B.Sc. Information Technology graduate based in Mumbai, India, with experience in application support and a passion for building full-stack applications.
 
-🚀 Aspiring Java Full Stack Developer
+- 🎓 Pursuing Java Full Stack Development training at IT Vedant.
+- 🛠️ Building **Lensify**, a multi-tenant optical shop management system.
+- 🔐 Interested in secure REST APIs, authentication and database design.
+- 📱 Exploring both responsive web and React Native applications.
+- 🌱 Strengthening my knowledge of DSA, system design and deployment.
+- 🤝 Open to junior software developer and Java full-stack opportunities.
 
-🌱 Currently learning **Spring Boot, Hibernate, REST APIs, JWT, React & DSA**
+<br clear="both"/>
 
-🔭 Building **Lensify – Optical Shop Management System**
-
-💡 Passionate about Backend Development, System Design & Scalable Applications
-
-⚡ **Goal:** Become a Software Engineer building modern web applications.
-
-<br>
-
----
-
-# ⚡ Tech Stack
+## 🧰 Technology Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,vite,js,html,css,bootstrap,mysql,mongodb,git,github,postman,vscode,idea,eclipse&perline=8"/>
+**Languages**
+
+<img alt="Java, JavaScript and C sharp" src="https://skillicons.dev/icons?i=java,js,cs&theme=dark"/>
+
+**Backend & Databases**
+
+<img alt="Spring, Hibernate, Maven, MySQL" src="https://skillicons.dev/icons?i=spring,hibernate,maven,mysql&theme=dark"/>
+
+<img alt="Microsoft SQL Server" src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<img alt="REST API" src="https://img.shields.io/badge/REST_API-0891B2?style=flat-square"/>
+<img alt="JWT" src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens"/>
+
+**Frontend & Mobile**
+
+<img alt="React, Vite, HTML, CSS, Bootstrap" src="https://skillicons.dev/icons?i=react,vite,html,css,bootstrap&theme=dark"/>
+
+<img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img alt="Expo" src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo"/>
+
+**Tools & Deployment**
+
+<img alt="Git, GitHub, GitHub Actions, Postman, VS Code, Eclipse, Visual Studio" src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vscode,eclipse,visualstudio&theme=dark"/>
+
+<img alt="IIS" src="https://img.shields.io/badge/IIS-0078D4?style=flat-square"/>
+<img alt="Render" src="https://img.shields.io/badge/Render-101010?style=flat-square&logo=render"/>
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel"/>
 
 </div>
 
 ---
 
-# 🚀 Featured Project
+## 🚀 Featured Project — Lensify
 
-## Lensify
+### Optical Shop Management System
 
-**A Full Stack Optical Shop Management System**
+A full-stack application designed to streamline optical shop operations using a multi-tenant architecture.
 
-✨ Features
+<div align="center">
 
-- 👤 Customer Management
-- 👓 Product & Lens Management
-- 📝 Prescription Management
-- 💳 Billing System
-- 📊 Dashboard
-- 👨‍💼 User Management
-- 🔍 Advanced Search
-- ⚙ Spring Boot REST API
-- ⚛ React Frontend
-- 🗄 MySQL Database
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img alt="JWT" src="https://img.shields.io/badge/JWT-111827?style=for-the-badge&logo=jsonwebtokens"/>
 
----
+</div>
 
-# 🏆 GitHub Achievements
+| Business Features | Engineering Features |
+| :--- | :--- |
+| Customer & prescription management | REST API architecture |
+| Product, category & lens inventory | JWT authentication |
+| Orders, billing & payments | Role-based access control |
+| Dashboard & business insights | JPA / Hibernate persistence |
+| User management | Platform and tenant databases |
+| Search and filtering | Layered backend architecture |
 
-<p align="center">
+### 🏗️ Architecture Overview
 
-<img src="https://github-profile-trophy.vercel.app/?username=kasrungsarvesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"/>
-
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kasrungsarvesh&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="48%" src="https://streak-stats.demolab.com?user=kasrungsarvesh&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kasrungsarvesh&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kasrungsarvesh&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kasrungsarvesh&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🌱 Currently Exploring
-
-```text
-✔ Spring Boot
-✔ Hibernate & JPA
-✔ JWT Authentication
-✔ REST APIs
-✔ React
-✔ MySQL
-✔ GitHub Actions
-✔ Data Structures & Algorithms
-✔ System Design
+```mermaid
+flowchart TD
+    WEB["React Web App"] --> API["Spring Boot REST API"]
+    MOB["React Native App"] --> API
+    API --> SEC["JWT & Spring Security"]
+    SEC --> SERVICE["Business Services"]
+    SERVICE --> PLATFORM[("Platform Database")]
+    SERVICE --> TENANT[("Tenant Databases")]
+    SERVICE --> MAIN[("Primary Database")]
 ```
 
----
+<div align="center">
 
-# 💬 Developer Quote
+<a href="https://github.com/kasrungsarvesh/Lensify"><img alt="Frontend source code" src="https://img.shields.io/badge/Frontend_Repository-0891B2?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/kasrungsarvesh/lensify-backend"><img alt="Backend source code" src="https://img.shields.io/badge/Backend_Repository-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"/></a>
 
-<p align="center">
+</div>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+## 📂 More Projects
 
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/kasrungsarvesh">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://skillicons.dev/icons?i=vercel"/>
-</a>
-
-</p>
+| Project | Technologies | Description |
+| :--- | :--- | :--- |
+| [Bill Splitter](https://github.com/kasrungsarvesh/Bill-Splitter) | JavaScript, HTML, CSS | Split expenses between multiple people. |
+| Customer Feedback System | Spring Boot, React, MySQL | Authentication, feedback management and administrative dashboard. |
+| WhatsApp Notification System | C#, Selenium, Excel | Desktop notification automation project. |
+| Aura & Arch Studio | ASP.NET MVC, ADO.NET, SQL Server | SPA booking portal. |
 
 ---
+
+## 📊 GitHub Insights
 
 <div align="center">
 
-### ⭐ *"Code • Learn • Build • Repeat"* ⭐
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=kasrungsarvesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE"/>
+<img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=kasrungsarvesh&theme=tokyonight&hide_border=true&background=0D1117"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient"/>
+<img width="47%" alt="Top languages by GitHub repository code" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kasrungsarvesh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE"/>
+<img width="47%" alt="Repository statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kasrungsarvesh&theme=tokyonight"/>
+
+<img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kasrungsarvesh&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true"/>
 
 </div>
-````
+
+<!-- Enable the snake section after .github/workflows/snake.yml runs successfully by removing the next opening comment marker and its closing marker. -->
+<!--
+## 🐍 Animated Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kasrungsarvesh/kasrungsarvesh/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kasrungsarvesh/kasrungsarvesh/output/snake.svg"/>
+  <img width="100%" alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/kasrungsarvesh/kasrungsarvesh/output/snake.svg"/>
+</picture>
+-->
+<!-- Until the workflow runs, the activity graph above remains available. -->
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img width="98%" alt="GitHub profile trophies" src="https://github-profile-trophy.vercel.app/?username=kasrungsarvesh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"/>
+
+</div>
+
+---
+
+## 🎯 Current Learning Roadmap
+
+```java
+public class DeveloperJourney {
+    String[] building = {"Lensify", "REST APIs", "React Native"};
+    String[] exploring = {"System Design", "DSA", "CI/CD"};
+    String goal = "Build reliable, secure and scalable software";
+}
+```
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/kasrungsarvesh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+<a href="mailto:kasrungsarvesh3@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<!-- Add your actual LinkedIn URL and portfolio URL here when available. -->
+
+**Open to Java Full Stack & Junior Software Developer opportunities.**
+
+*Code. Learn. Build. Improve.*
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:164E63,100:0891B2"/>
+
+</div>
